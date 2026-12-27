@@ -6,6 +6,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: unzip -o mahoraga.zip
+      - run: sed -i 's/class Registro {/class RegistroColoso {/' src/main/java/com/ejemplo/mahoraga/ColosoCliente.java
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
